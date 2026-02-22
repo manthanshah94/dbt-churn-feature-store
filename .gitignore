@@ -1,0 +1,7 @@
+target/
+dbt_packages/
+logs/
+local.duckdb
+local.duckdb.wal
+venv/
+.env

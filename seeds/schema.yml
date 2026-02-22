@@ -1,0 +1,11 @@
+version: 2
+
+seeds:
+  - name: raw_sales
+    config:
+      column_types:
+        order_id: integer
+        customer_id: integer
+        product: varchar
+        amount: integer
+        order_date: date

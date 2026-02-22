@@ -1,0 +1,36 @@
+version: 2
+
+models:
+  - name: stg_customers
+    description: "Cleaned customer demographics"
+    columns:
+      - name: customer_id
+        tests: [unique, not_null]
+      - name: email
+        tests: [unique, not_null]
+      - name: membership_tier
+        tests:
+          - accepted_values:
+              values: ['premium', 'standard']
+
+  - name: stg_orders
+    description: "Cleaned orders with anomaly flags"
+    columns:
+      - name: order_id
+        tests: [unique, not_null]
+      - name: status
+        tests:
+          - accepted_values:
+              values: ['completed', 'returned', 'pending']
+
+  - name: stg_products
+    description: "Clean product catalog, unknown products excluded"
+    columns:
+      - name: product_id
+        tests: [unique, not_null]
+
+  - name: stg_events
+    description: "Clickstream events with engagement scoring"
+    columns:
+      - name: customer_id
+        tests: [not_null]
