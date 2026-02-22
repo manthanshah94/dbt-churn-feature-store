@@ -1,0 +1,15 @@
+product_id,product_name,category,unit_price,brand
+101,Cordless Drill,Power Tools,124.99,DeWalt
+102,Paint Roller Set,Paint,179.99,Wooster
+103,LED Shop Light,Lighting,124.99,Hykolity
+104,Measuring Tape 25ft,Hand Tools,59.99,Stanley
+201,Potting Mix 2cu ft,Garden,34.99,Miracle-Gro
+202,Garden Hose 50ft,Garden,79.99,Flexzilla
+203,Pruning Shears,Garden,89.99,Fiskars
+204,Wheelbarrow,Garden,129.99,Jackson
+205,Pressure Washer,Outdoor,89.99,Sun Joe
+301,Smart Thermostat,Smart Home,199.99,Nest
+303,Security Camera 4pk,Smart Home,599.99,Arlo
+304,Smart Lock,Smart Home,449.99,Schlage
+305,LED Bulbs 12pk,Lighting,49.99,Philips
+999,Unknown Product,,,

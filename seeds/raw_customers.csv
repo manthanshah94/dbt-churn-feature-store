@@ -1,0 +1,11 @@
+customer_id,full_name,email,city,state,signup_date,membership_tier
+1,Alice Johnson,alice@email.com,Seattle,WA,2022-01-15,premium
+2,Bob Smith,bob@email.com,Portland,OR,2022-03-22,standard
+3,Carol White,carol@email.com,Seattle,WA,2021-11-08,premium
+4,David Brown,david@email.com,Boise,ID,2023-02-14,standard
+5,Eve Davis,eve@email.com,Seattle,WA,2022-07-30,premium
+6,Frank Miller,frank@email.com,Portland,OR,2021-09-11,standard
+7,Grace Wilson,grace@email.com,Tacoma,WA,2023-05-19,standard
+8,Henry Moore,henry@email.com,Seattle,WA,2022-12-01,premium
+9,Iris Taylor,iris@email.com,Boise,ID,2023-08-22,standard
+10,Jack Anderson,jack@email.com,Portland,OR,2021-06-17,premium
